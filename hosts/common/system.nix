@@ -29,6 +29,8 @@ in
     LC_TIME = "en_US.UTF-8";
   };
 
+  systemd.package = config.boot.kernelPackages.systemd;
+
   services = {
     upki.enable = true;
     fwupd.enable = true;
