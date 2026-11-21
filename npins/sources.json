@@ -25,9 +25,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "1dd30c29c88d99ce295f15e27f93c49bc5fbae07",
-      "url": "https://github.com/nix-community/disko/archive/1dd30c29c88d99ce295f15e27f93c49bc5fbae07.tar.gz",
-      "hash": "sha256-h2BYMW4nTFpIqnMd8gwAPFmJAp/1wWLQ6vT0NfL5qt4="
+      "revision": "b4b178f363e2e301a6137d734414b1c0182690aa",
+      "url": "https://github.com/nix-community/disko/archive/b4b178f363e2e301a6137d734414b1c0182690aa.tar.gz",
+      "hash": "sha256-D95UsazXHYGv3cCKoiKAdkWttY+IewbtrCy1IB/b7rQ="
     },
     "flake-compat": {
       "type": "Git",
@@ -51,9 +51,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "d5725b07982374282336e29c9aa17157e477e5c8",
-      "url": "https://github.com/glide-browser/glide.nix/archive/d5725b07982374282336e29c9aa17157e477e5c8.tar.gz",
-      "hash": "sha256-e4MNi8eB64VPnCRAcDziSSFdyVOzpgi4vPa6Tbc8ii8="
+      "revision": "24fe24feae87136f4e9a973380c2381fffa6aafb",
+      "url": "https://github.com/glide-browser/glide.nix/archive/24fe24feae87136f4e9a973380c2381fffa6aafb.tar.gz",
+      "hash": "sha256-IedtM0u78+RTjhzfcSnYhs0TeweUi+w45+fyN3zloFA="
     },
     "home-manager": {
       "type": "Git",
@@ -64,9 +64,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "82ce401aa350502897c3f2e85f384d61cd3b0b6d",
-      "url": "https://github.com/nix-community/home-manager/archive/82ce401aa350502897c3f2e85f384d61cd3b0b6d.tar.gz",
-      "hash": "sha256-rkrJwLgLSHBnXfgoSKIDa+2LLGdTqynsV3GAxOTGhUU="
+      "revision": "84b10ba48b25ae0e8a87867684e5f025f550db58",
+      "url": "https://github.com/nix-community/home-manager/archive/84b10ba48b25ae0e8a87867684e5f025f550db58.tar.gz",
+      "hash": "sha256-eJpMNE/0ncEv/deNrr8wxhF4E/LZqHeDFDOkumUoR8c="
     },
     "niri": {
       "type": "Git",
@@ -77,9 +77,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "8471ad71a8f49527fdd98a81316720fb1b793368",
-      "url": "https://github.com/epireyn/niri-flake/archive/8471ad71a8f49527fdd98a81316720fb1b793368.tar.gz",
-      "hash": "sha256-j3rLEA1OcpUK/mzVv1hhpP4v8NGeb08A1qW6Jit4f+E="
+      "revision": "155c82341c41b817e95435c7f3471007a52ce279",
+      "url": "https://github.com/epireyn/niri-flake/archive/155c82341c41b817e95435c7f3471007a52ce279.tar.gz",
+      "hash": "sha256-ylijm715W8AEEvy8QAZUhtFol2zv80rZ2F4LjjUioyk="
     },
     "nix-index-database": {
       "type": "Git",
@@ -90,9 +90,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "af9249ca33bc2efaae5d071e4c67ddef19dcb681",
-      "url": "https://github.com/nix-community/nix-index-database/archive/af9249ca33bc2efaae5d071e4c67ddef19dcb681.tar.gz",
-      "hash": "sha256-iGNtQnUZsi+v6/4NbtYr+dsmASa6GkzXtUcTpE8F3mE="
+      "revision": "dc814325a5da6712f1eaa5f99cfa5f9ce4aa3cb5",
+      "url": "https://github.com/nix-community/nix-index-database/archive/dc814325a5da6712f1eaa5f99cfa5f9ce4aa3cb5.tar.gz",
+      "hash": "sha256-Qe8pt4CGwko+PM9q69RPUXo2SzxUH7IRA0hUMj6rzn4="
     },
     "nixivim": {
       "type": "Git",
@@ -129,16 +129,16 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "b6ca87f78ec5bafc4b2aef7b29803dcf419266af",
-      "url": "https://github.com/NixOS/nixos-hardware/archive/b6ca87f78ec5bafc4b2aef7b29803dcf419266af.tar.gz",
-      "hash": "sha256-4s5CRvkYX4oAJVZ+zu2bBKFH2gG2GqN6OKHEWgJr1AY="
+      "revision": "274a526859231d19c0de183ffb3b97857461b6c8",
+      "url": "https://github.com/NixOS/nixos-hardware/archive/274a526859231d19c0de183ffb3b97857461b6c8.tar.gz",
+      "hash": "sha256-StunNPOxevK93m78TUXd9/29ICxojoQiyM+wOK4g+wo="
     },
     "nixpkgs": {
       "type": "Channel",
       "name": "nixos-unstable",
       "artifact": "nixexprs.tar.xz",
-      "url": "https://releases.nixos.org/nixos/unstable/nixos-26.11pre1119549.d5cc68339997/nixexprs.tar.xz",
-      "hash": "sha256-bTKSclXJAmo9qdxPedTBHUGr8awPr4BrbOoOutJsYIc="
+      "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1132319.e713fda5ec9f/nixexprs.tar.xz",
+      "hash": "sha256-SBSMjrMszjivAkz/ppocNu6AF7GIxCeLJvV/V5C1fTg="
     },
     "sops-nix": {
       "type": "Git",
@@ -149,9 +149,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "fe7b4228405aeac2ce7192c2049a6e2bc8637082",
-      "url": "https://github.com/Mic92/sops-nix/archive/fe7b4228405aeac2ce7192c2049a6e2bc8637082.tar.gz",
-      "hash": "sha256-Ivif/kuD68yEOKcZZG3zSwNMFUuIgzUgeJuzcHrQy+8="
+      "revision": "d5abe5e53200ad48254e8e6bd95e6cef94e66577",
+      "url": "https://github.com/Mic92/sops-nix/archive/d5abe5e53200ad48254e8e6bd95e6cef94e66577.tar.gz",
+      "hash": "sha256-2p8/wnENYHU2Z79Ir/rpq+V1sMI9mSD6xGAlvlbVBUY="
     },
     "stylix": {
       "type": "Git",
@@ -162,9 +162,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "3e27b6c499e507df6e3bb8eca3614f5c95e28140",
-      "url": "https://github.com/danth/stylix/archive/3e27b6c499e507df6e3bb8eca3614f5c95e28140.tar.gz",
-      "hash": "sha256-2pkE97wOXAYIn2/Nhs9y+iR0qVT+g/3UtukXdkywxXc="
+      "revision": "3482216365d1a373c31b5d500a8671ff78f66a10",
+      "url": "https://github.com/danth/stylix/archive/3482216365d1a373c31b5d500a8671ff78f66a10.tar.gz",
+      "hash": "sha256-Mv2wmGmur+kkEF3WdSfqrwrraAbRTnYjMPKVoWHpLd8="
     },
     "vicinae-extensions": {
       "type": "Git",
@@ -175,9 +175,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "181904331f5289b53ee3443f98cfa5441d399f35",
-      "url": "https://github.com/vicinaehq/extensions/archive/181904331f5289b53ee3443f98cfa5441d399f35.tar.gz",
-      "hash": "sha256-UR269g8GwB5jywGcxqViVscjl8gtvRO9XjtCoGnUbSs="
+      "revision": "85282aa0fee6a3b8563db89f1874833c9e33e231",
+      "url": "https://github.com/vicinaehq/extensions/archive/85282aa0fee6a3b8563db89f1874833c9e33e231.tar.gz",
+      "hash": "sha256-XMuPu1ycx4aXiBuxwabMSAMYGhimZaEvfkPSf0GgneY="
     }
   },
   "version": 8

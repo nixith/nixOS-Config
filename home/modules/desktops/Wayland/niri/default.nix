@@ -49,6 +49,8 @@ in
         oo7-portal
       ];
     };
+    # niri-flake force-enables this for some reason???
+    services.gnome-keyring.enable = lib.mkForce false;
     services.kanshi.systemdTarget = lib.mkIf config.nixith.kanshi.enable "niri.service";
     home.packages = with pkgs; [
       nautilus
