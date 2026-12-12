@@ -11,6 +11,8 @@ let
 in
 {
 
+  nixith.run0.enable = true;
+
   nix.nixPath = [
     "nixos-system=${
       config.users.users.${config.nixith.user}.home
@@ -32,6 +34,13 @@ in
     ];
     #"/swap".options = [ "noatime" ];
   };
+
+  swapDevices = [
+    {
+      device = "/var/lib/swapfile";
+      size = 16 * 1024; # 16GB
+    }
+  ];
 
   networking = {
     useNetworkd = true;
@@ -90,9 +99,9 @@ in
   nixpkgs.config.allowUnfree = true;
   boot.extraSystemdUnitPaths = [ "/etc/systemd-mutable/system" ];
   boot = {
+    kernelPackages = pkgs.linuxPackages_latest;
     supportedFilesystems = [ "btrfs" ];
 
-    kernelPackages = pkgs.linuxKernel.packages.linux_xanmod_stable;
     loader.efi = {
       canTouchEfiVariables = true;
       #efiSysMountPoint = "/boot/";
@@ -188,7 +197,10 @@ in
   #  system.stateVersion = "22.11"; # Did you read the comment?
   system = {
     stateVersion = "22.11";
+    etc.overlay.enable = true;
+    nixos-init.enable = true;
   };
+  services.userborn.enable = true;
 
   # appimage compat
   programs.appimage = {
