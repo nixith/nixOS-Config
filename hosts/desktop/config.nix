@@ -18,6 +18,7 @@
     ../modules/nvidia.nix
     ../modules/steam.nix
     ../modules/wireshark.nix
+    ../modules/secureboot.nix
     ./disko.nix
   ];
 
@@ -30,6 +31,7 @@
     niri.enable = true;
     noctalia.enable = true;
     nvidia.enable = true;
+    secureboot.enable = true;
     steam.enable = true;
     wireshark.enable = true;
   };
