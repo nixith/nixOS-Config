@@ -11,10 +11,6 @@ in
 
   options.nixith.run0 = {
     enable = lib.mkEnableOption "enable run0 over sudo";
-    config = lib.mkOption {
-      type = lib.types.str;
-      description = "niri config (make into nix config eventually)";
-    };
   };
 
   config = lib.mkIf cfg.enable {

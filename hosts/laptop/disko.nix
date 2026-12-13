@@ -49,7 +49,7 @@
                         mountOptions = [ "compress=zstd" ];
                       };
                       "/home" = {
-                        mountpoint = "/";
+                        mountpoint = "/home";
                         mountOptions = [ "compress=zstd" ];
                       };
                       "/nix" = {

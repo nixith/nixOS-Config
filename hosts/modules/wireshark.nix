@@ -1,19 +1,25 @@
 {
-  user,
-  pkgs,
   config,
+  lib,
   ...
 }:
 let
-  user = config.nixith.user;
+  cfg = config.nixith.wireshark;
 in
 {
-  programs.wireshark = {
-    enable = true;
-    dumpcap.enable = true;
-    usbmon.enable = true;
-    package = pkgs.wireshark;
+
+  options.nixith.wireshark = {
+    enable = lib.mkEnableOption "enable wireshark (needs setuid :( )";
   };
 
-  users.users.${user}.extraGroups = [ "wireshark" ];
+  config = lib.mkIf cfg.enable {
+
+    programs.wireshark = {
+      enable = true;
+      dumpcap.enable = true;
+      usbmon.enable = true;
+    };
+
+    users.users.${config.nixith.user}.extraGroups = [ "wireshark" ];
+  };
 }
