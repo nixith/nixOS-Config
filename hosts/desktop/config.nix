@@ -29,6 +29,7 @@
     };
     niri.enable = true;
     noctalia.enable = true;
+    nvidia.enable = true;
     steam.enable = true;
     wireshark.enable = true;
   };
