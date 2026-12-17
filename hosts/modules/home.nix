@@ -1,6 +1,7 @@
 {
   user,
   pkgs,
+  gui ? true,
   ...
 }:
 
@@ -41,17 +42,17 @@ in
 
   nixith = {
     neovim.enable = true;
-    gui.enable = true;
+    gui.enable = gui;
     cli.enable = true;
-    mpv.enable = true;
+    mpv.enable = gui;
     fish.enable = true;
     starship.enable = true;
     niri = {
-      enable = true;
+      enable = gui;
       config = builtins.readFile ./config.kdl;
     };
     # vicinae.enable = true;
-    ghostty.enable = true;
+    ghostty.enable = gui;
   };
   # Let Home Manager install and manage itself.
   programs.home-manager.enable = true;
