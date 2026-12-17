@@ -16,6 +16,10 @@ in
 
   options.nixith.secureboot = {
     enable = lib.mkEnableOption "enable secure boot";
+    enableMeasuring = lib.mkOption {
+      type = lib.types.bool;
+      default = false; # not every system supports it
+    };
   };
 
   config = lib.mkIf cfg.enable {
@@ -39,6 +43,17 @@ in
         autoReboot = true;
       };
       pkiBundle = "/var/lib/sbctl";
+
+      #systemd-pcrlock measurement
+      configurationLimit = 4;
+      measuredBoot = lib.mkIf cfg.enableMeasuring {
+        enable = true;
+        pcrs = [
+          0
+          4
+          7
+        ];
+      };
     };
   };
 }
