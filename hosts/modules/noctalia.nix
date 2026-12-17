@@ -13,6 +13,9 @@ in
   };
 
   config = lib.mkIf cfg.enable {
+    environment.systemPackages = with pkgs; [
+      glib
+    ];
     programs.noctalia = {
       enable = true;
       systemd.enable = true;
