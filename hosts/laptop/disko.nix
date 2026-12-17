@@ -30,7 +30,7 @@
                   type = "luks";
                   name = "crypted";
                   # disable settings.keyFile if you want to use interactive password entry
-                  passwordFile = "/tmp/secret.key"; # Interactive
+
                   settings = {
                     allowDiscards = true;
                     crypttabExtraOpts = [
@@ -44,12 +44,12 @@
                     type = "btrfs";
                     extraArgs = [ "-f" ];
                     subvolumes = {
-                      "/root" = {
-                        mountpoint = "/";
-                        mountOptions = [ "compress=zstd" ];
-                      };
+                      #"/root" = {
+                      #  mountpoint = "/";
+                      #  mountOptions = [ "compress=zstd" ];
+                      #};
                       "/home" = {
-                        mountpoint = "/home";
+                        mountpoint = "/";
                         mountOptions = [ "compress=zstd" ];
                       };
                       "/nix" = {

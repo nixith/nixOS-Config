@@ -20,8 +20,8 @@ in
     ../modules/iwd.nix
     ../modules/niri.nix
     ../modules/noctalia.nix
+    ../modules/secureboot.nix
     ../modules/steam.nix
-    ../modules/uefi.nix
     ../modules/wireshark.nix
     ./disko.nix
   ];
@@ -32,11 +32,14 @@ in
       hostname = "laptop";
       facterReport = ./facter.json;
     };
+    secureboot = {
+      enable = true;
+      enableMeasuring = true;
+    };
     iwd.enable = true;
     niri.enable = true;
     noctalia.enable = true;
     steam.enable = true;
-    uefi.enable = true;
     wireshark.enable = true;
   };
 
