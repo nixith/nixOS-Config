@@ -34,6 +34,8 @@ in
       enable = true;
       package = pkgs.niri;
     };
+    # use oo7-cli instead
+    services.gnome.gnome-keyring.enable = pkgs.lib.mkForce false;
     xdg.portal.config.niri = {
       "org.freedesktop.impl.portal.Secret" = pkgs.lib.mkForce "oo7-portal";
     };
