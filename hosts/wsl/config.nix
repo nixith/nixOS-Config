@@ -14,6 +14,7 @@ in
   ];
   imports = [
     ../modules/common.nix
+    (import pins.NixOS-WSL).outputs.nixosModules.default
   ];
 
   nixith = {
